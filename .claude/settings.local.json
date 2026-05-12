@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Remove-Item \"y:\\\\AI Work\\\\Shorts\\\\__init__.py\")",
+      "PowerShell(python --version)",
+      "PowerShell(pip --version)",
+      "PowerShell(python3 --version)",
+      "PowerShell(python3 -m pip --version)",
+      "PowerShell(& \"C:\\\\Users\\\\kmhan\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\python.exe\" --version)",
+      "PowerShell(& \"C:\\\\Users\\\\kmhan\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\python.exe\" -m pip install -r \"y:\\\\AI Work\\\\Shorts\\\\requirements.txt\" 2>&1)",
+      "PowerShell($env:PATH -split \";\" | Where-Object { $_ -ne \"\" } | Select-Object -First 20)",
+      "PowerShell(& \"C:\\\\Users\\\\kmhan\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python314\\\\python.exe\" --version)",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"y:\\\\AI Work\\\\Shorts\\\\episodes\\\\���������̾�\")"
+    ]
+  }
+}
